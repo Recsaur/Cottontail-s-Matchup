@@ -1,3 +1,12 @@
 [gd_scene format=3 uid="uid://b3tvdrf7u3f53"]
 
+[ext_resource type="PackedScene" uid="uid://ckcttre2usr4n" path="res://bun.tscn" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://choivm0ue3vj2" path="res://dile.tscn" id="2_h2yge"]
+
 [node name="Main" type="Node2D" unique_id=765333528]
+
+[node name="Bun" parent="." unique_id=134365210 instance=ExtResource("1_0xm2m")]
+position = Vector2(413, 352)
+
+[node name="Dile" parent="." unique_id=1095128654 instance=ExtResource("2_h2yge")]
+position = Vector2(777, 337)

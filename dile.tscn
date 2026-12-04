@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://choivm0ue3vj2"]
+
+[ext_resource type="Texture2D" uid="uid://davi2vg0w1xdt" path="res://Assets/Holder_Dile.png" id="1_vso61"]
+
+[node name="Dile" type="Node2D" unique_id=1095128654]
+scale = Vector2(0.7, 0.7)
+
+[node name="HolderDile" type="Sprite2D" parent="." unique_id=1922092517]
+position = Vector2(1, -1)
+texture = ExtResource("1_vso61")

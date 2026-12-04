@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://ckcttre2usr4n"]
+
+[ext_resource type="Texture2D" uid="uid://iqoiq7y16bn1" path="res://Assets/Holder_Bun.png" id="1_0xcwf"]
+
+[node name="Bun" type="Node2D" unique_id=134365210]
+scale = Vector2(0.7, 0.7)
+
+[node name="HolderBun" type="Sprite2D" parent="." unique_id=1548741865]
+position = Vector2(0, 1)
+texture = ExtResource("1_0xcwf")
